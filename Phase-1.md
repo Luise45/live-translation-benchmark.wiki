@@ -74,3 +74,5 @@ Lizenz und kommerzielle Nutzbarkeit= Gibt es Einschränkungen für kommerzielle 
 Terminologie-/Kontextanpassung= Kann das Modell mit Glossaren, Vocabulary Boosting, Kontext oder ähnlichen Mechanismen auf schwierige Begriffe, Namen, Vertragsnummern und Produktbezeichnungen vorbereitet werden?
 
 
+# Detailrecherche
+[Google Cloud Speech-to-Text + Translation + Text-to-Speech.pdf](https://github.com/user-attachments/files/34226361/TD-Google.Cloud.Speech-to-Text.%2B.Translation.%2B.Text-to-Speech-311026-212529.pdf)
