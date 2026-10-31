@@ -24,3 +24,4 @@ Die Shortlist wird unter gleichen Bedingungen gemessen. Dafür entsteht ein Eval
 **Phase 4: Auswertung und Übergabe**
 
 Aus den Messwerten entsteht über den Kriterienkatalog ein Ranking, ergänzt um ein Kostenmodell je Gesprächsminute und die offenen Risiken. Ergebnis: Ergebnisbericht mit Empfehlung, Rohdaten, Abschlusspräsentation.
+[TD-Shortlist - angepasst-311026-211946.pdf](https://github.com/user-attachments/files/34226288/TD-Shortlist.-.angepasst-311026-211946.pdf)
