@@ -48,3 +48,29 @@ Die Modelle werden mithilfe der Kriterien miteinander verglichen.
 **Shortlist Matrix:**
 
 Eine fertige Liste der Modelle erstellen.
+
+
+
+# Kernkriterien für die Auswahl
+
+Eignung für Live Translation= Ist die Lösung grundsätzlich für laufende Sprachübersetzung in einem Telefongespräch geeignet und nicht nur für Batch-Verarbeitung, reine Transkription oder reine Textübersetzung?
+
+Architektur= Ist die Lösung eine kaskadierte Pipeline oder ein direktes Speech-to-Speech-Modell? Beide Architekturen sollen berücksichtigt und klar gekennzeichnet werden. Eine bestimmte Quote ist nicht nötig.
+
+Realtime-/Streaming-Fähigkeit = Kann Audio bereits während des Gesprächs fortlaufend verarbeitet werden? Das ist Voraussetzung für einen realistischen Live-Use-Case.
+
+Sprachunterstützung und Bidirektionalität= Deutsch und Englisch müssen auf jeden Fall berücksichtigt werden. Weitere Sprachen sind insbesondere Bulgarisch, Polnisch, Französisch, Italienisch und Spanisch. Zusätzlich können Sprachen aufgenommen werden, die Teammitglieder selbst sprechen, weil dadurch valide Tests leichter möglich sind.
+
+Telefonie-/Audio-Kompatibilität= Kann die Lösung mit telefonietypischem Audio umgehen, z. B. niedrigerer Audioqualität, Telefon-Codecs oder entsprechenden Sampling-Raten?
+
+Technische Evaluierbarkeit= Kann die Lösung im Projekt praktisch getestet werden, z. B. über API oder Self-hosting? Ein fehlender API-Key ist nicht automatisch Ausschlussgrund, solange ein Zugang beschafft werden kann.
+
+Produktreife / Entwicklungsstatus= GA, Preview, Beta oder Research. Preview-/Beta-Modelle sind ausdrücklich erwünscht und sollen nicht ausgeschlossen, sondern klar gekennzeichnet werden.
+
+Verarbeitungsort / Datenregion= EU-Verarbeitung wird bevorzugt, Deutschland wäre ideal. Modelle außerhalb der EU dürfen dennoch aufgenommen werden, wenn sie technisch interessant sind; die Abweichung muss sichtbar markiert werden.
+
+Lizenz und kommerzielle Nutzbarkeit= Gibt es Einschränkungen für kommerzielle Nutzung, Self-hosting, Evaluation oder Veröffentlichung von Benchmark-Ergebnissen?
+
+Terminologie-/Kontextanpassung= Kann das Modell mit Glossaren, Vocabulary Boosting, Kontext oder ähnlichen Mechanismen auf schwierige Begriffe, Namen, Vertragsnummern und Produktbezeichnungen vorbereitet werden?
+
+
