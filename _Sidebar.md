@@ -1,0 +1,1 @@
+Sidebar[Sidebar](https://github.com/Luise45/live-translation-benchmark/wiki/Benchmark-f%C3%BCr-Live-Translation-Sprachmodelle)
