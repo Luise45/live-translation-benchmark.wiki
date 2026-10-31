@@ -1,4 +1,5 @@
-## Produktvision:
+**Produktvision:**
+
 Wir möchten herausfinden, welches Sprachmodell sich am besten für Live-Übersetzungen in Telefongesprächen eignet.
 
 Das fertige Produkt soll ermöglichen das:
